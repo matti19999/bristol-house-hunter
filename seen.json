@@ -350,7 +350,9 @@
   "Rightmove:95991519": "2026-12-01T02:48:25+00:00",
   "Rightmove:95991522": "2026-12-01T02:48:25+00:00",
   "Rightmove:95991525": "2026-12-01T02:48:25+00:00",
-  "Rightmove:95991528": "2026-12-01T02:48:25+00:00"
+  "Rightmove:95991528": "2026-12-01T02:48:25+00:00",
+  "Rightmove:96028296": "2026-12-01T20:00:16+00:00",
+  "Rightmove:96007887": "2026-12-01T20:00:16+00:00"
  },
  "failures": {
   "Rightmove": 0,
@@ -3191,6 +3193,38 @@
    "agent": "Digs",
    "agent_phone": "0117 463 0400",
    "first_seen": "2026-12-01T02:48:25+00:00"
+  },
+  "Rightmove:96028296": {
+   "source": "Rightmove",
+   "id": "96028296",
+   "url": "https://www.rightmove.co.uk/properties/96028296",
+   "beds": 5,
+   "pppw": 183.46153846153848,
+   "bills_included": false,
+   "address": "Arley Park Ref 782",
+   "walk_min": 20,
+   "note": "available 11 Jun 2027",
+   "bathrooms": 2,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/222f69257/96028296/222f69257517fe4434a7816285f01eec_max_476x317.jpeg",
+   "agent": "Jackson Property Management Ltd",
+   "agent_phone": "0117 463 1460",
+   "first_seen": "2026-12-01T20:00:16+00:00"
+  },
+  "Rightmove:96007887": {
+   "source": "Rightmove",
+   "id": "96007887",
+   "url": "https://www.rightmove.co.uk/properties/96007887",
+   "beds": 5,
+   "pppw": 201.92307692307693,
+   "bills_included": false,
+   "address": "Clifton Road, Bristol, BS8",
+   "walk_min": 14,
+   "note": "available 01 Jul 2027",
+   "bathrooms": 5,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8b9dfe137/96007887/8b9dfe137308ce99a6c977d96b34f1bf_max_476x317.jpeg",
+   "agent": "OpenRent",
+   "agent_phone": "020 3322 3265",
+   "first_seen": "2026-12-01T20:00:16+00:00"
   }
  },
  "search": "[{\"bedrooms\": [5], \"min_bathrooms\": 2}, {\"max_pppw\": 210, \"max_pppw_bills_included\": 225}, {\"from_date\": \"2027-06-01\"}, 25]",
