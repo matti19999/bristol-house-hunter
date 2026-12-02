@@ -352,7 +352,8 @@
   "Rightmove:95991525": "2026-12-01T02:48:25+00:00",
   "Rightmove:95991528": "2026-12-01T02:48:25+00:00",
   "Rightmove:96028296": "2026-12-01T20:00:16+00:00",
-  "Rightmove:96007887": "2026-12-01T20:00:16+00:00"
+  "Rightmove:96007887": "2026-12-01T20:00:16+00:00",
+  "Rightmove:93878676": "2026-12-02T16:02:47+00:00"
  },
  "failures": {
   "Rightmove": 0,
@@ -2563,7 +2564,7 @@
    "bills_included": false,
    "address": "Triangle South FFF, Clifton, Bristol, BS8",
    "walk_min": 7,
-   "note": "available 01 Jun 2027",
+   "note": "available 01 Jul 2027",
    "bathrooms": 2,
    "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e77f4532b/95631624/e77f4532b2c69702e27883a4c43199da_max_476x317.jpeg",
    "agent": "Digs",
@@ -3225,6 +3226,22 @@
    "agent": "OpenRent",
    "agent_phone": "020 3322 3265",
    "first_seen": "2026-12-01T20:00:16+00:00"
+  },
+  "Rightmove:93878676": {
+   "source": "Rightmove",
+   "id": "93878676",
+   "url": "https://www.rightmove.co.uk/properties/93878676",
+   "beds": 5,
+   "pppw": 225.0,
+   "bills_included": true,
+   "address": "Flat 2, 15, Clare Street BS1 1XH",
+   "walk_min": 11,
+   "note": "available 05 Jul 2027",
+   "bathrooms": 2,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/27b953e98/93878676/27b953e9896b68d2b4c2862d759b3f9c_max_476x317.jpeg",
+   "agent": "Campbell Property",
+   "agent_phone": "03448 802222",
+   "first_seen": "2026-12-02T16:02:47+00:00"
   }
  },
  "search": "[{\"bedrooms\": [5], \"min_bathrooms\": 2}, {\"max_pppw\": 210, \"max_pppw_bills_included\": 225}, {\"from_date\": \"2027-06-01\"}, 25]",
