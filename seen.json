@@ -368,7 +368,8 @@
   "Rightmove:96243858": "2026-12-08T15:44:24+00:00",
   "Rightmove:96241644": "2026-12-08T15:44:24+00:00",
   "UniHomes:468722330": "2026-12-08T15:44:24+00:00",
-  "Rightmove:96288177": "2026-12-09T13:33:27+00:00"
+  "Rightmove:96288177": "2026-12-09T13:33:27+00:00",
+  "Rightmove:93878673": "2026-12-10T04:32:22+00:00"
  },
  "failures": {
   "Rightmove": 0,
@@ -2625,7 +2626,7 @@
    "beds": 5,
    "pppw": 173.0769230769231,
    "bills_included": false,
-   "address": "7-12 Triangle South, Clifton, Bristol, BS8",
+   "address": "South Side Central, Triangle South, Clifton, Bristol, Bristol City",
    "walk_min": 7,
    "note": "available 01 Jun 2027",
    "bathrooms": 2,
@@ -3497,6 +3498,22 @@
    "agent": "Jackson Property Management Ltd",
    "agent_phone": "0117 463 1460",
    "first_seen": "2026-12-09T13:33:27+00:00"
+  },
+  "Rightmove:93878673": {
+   "source": "Rightmove",
+   "id": "93878673",
+   "url": "https://www.rightmove.co.uk/properties/93878673",
+   "beds": 5,
+   "pppw": 225.0,
+   "bills_included": true,
+   "address": "Flat 1, 15, Clare Street BS1 1XH",
+   "walk_min": 11,
+   "note": "available 05 Jul 2027",
+   "bathrooms": 2,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/629504980/93878673/6295049803b0c7a630f313c4f0b350fd_max_476x317.jpeg",
+   "agent": "Campbell Property",
+   "agent_phone": "03448 802222",
+   "first_seen": "2026-12-10T04:32:22+00:00"
   }
  },
  "search": "[{\"bedrooms\": [5], \"min_bathrooms\": 2}, {\"max_pppw\": 210, \"max_pppw_bills_included\": 225}, {\"from_date\": \"2027-06-01\"}, 25]",
