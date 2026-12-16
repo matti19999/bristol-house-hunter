@@ -370,7 +370,8 @@
   "UniHomes:468722330": "2026-12-08T15:44:24+00:00",
   "Rightmove:96288177": "2026-12-09T13:33:27+00:00",
   "Rightmove:93878673": "2026-12-10T04:32:22+00:00",
-  "Rightmove:96331410": "2026-12-10T20:07:06+00:00"
+  "Rightmove:96331410": "2026-12-10T20:07:06+00:00",
+  "Rightmove:96528828": "2026-12-16T14:57:43+00:00"
  },
  "failures": {
   "Rightmove": 0,
@@ -3531,6 +3532,22 @@
    "agent": "OpenRent",
    "agent_phone": "020 3322 3265",
    "first_seen": "2026-12-10T20:07:06+00:00"
+  },
+  "Rightmove:96528828": {
+   "source": "Rightmove",
+   "id": "96528828",
+   "url": "https://www.rightmove.co.uk/properties/96528828",
+   "beds": 5,
+   "pppw": 191.53846153846155,
+   "bills_included": false,
+   "address": "St Michaels Hill - Kingsdown",
+   "walk_min": 6,
+   "note": "available 14 Aug 2027",
+   "bathrooms": 5,
+   "image": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9dd8b2af2/96528828/9dd8b2af2dcab0a10bf00ccf7576d0b4_max_476x317.jpeg",
+   "agent": "Ocean",
+   "agent_phone": "0117 463 0116",
+   "first_seen": "2026-12-16T14:57:43+00:00"
   }
  },
  "search": "[{\"bedrooms\": [5], \"min_bathrooms\": 2}, {\"max_pppw\": 210, \"max_pppw_bills_included\": 225}, {\"from_date\": \"2027-06-01\"}, 25]",
